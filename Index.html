@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Vaanu ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="pularaadha.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Happy Birthday Vaanu ❤️</h1>
+
+<p>
+Sila per namma life-la vandhu...
+namma naatkalaiye azhaga maathiduvaanga...
+Nee appadi oru person...
+</p>
+
+<a href="#about">
+<button>Open My Heart ✨</button>
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<img src="vaanu.jpg" class="profile">
+
+<h2>🌸 About Vaanu 🌸</h2>
+
+<div id="typing"></div>
+
+</section>
+
+<section class="favourites">
+
+<h2>Things She Loves ❤️</h2>
+
+<div class="cards">
+
+<div class="card">🍛 Dosa & Biriyani</div>
+<div class="card">🎨 Pastel Colours</div>
+<div class="card">🏸 Badminton</div>
+<div class="card">🌧️ Rainy Season</div>
+<div class="card">🌿 Gardening</div>
+<div class="card">🧘 Yoga</div>
+<div class="card">🏙️ Bangalore Dream</div>
+<div class="card">🎶 Sid Sriram</div>
+
+</div>
+
+</section>
+
+<section class="letter">
+
+<h2>💌 A Letter For You</h2>
+
+<p>
+
+Dear Vaanu,
+
+Birthday gift vaangalam...
+Cake cut pannalam...
+
+Aana sila feelings words-la dhaan
+solla mudiyum.
+
+Nee en life-la vandhadhukku thanks.
+
+Un smile-ku thanks.
+
+Un friendship-ku thanks.
+
+Happy Birthday Vaanu ❤️
+
+</p>
+
+</section>
+
+<section class="final">
+
+<h1>14 • June • 2026</h1>
+
+<h2>Forever Special ❤️</h2>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+text-align:center;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21")
+center/cover;
+position:relative;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.6);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:4rem;
+}
+
+.hero p{
+max-width:700px;
+margin:20px auto;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+}
+
+.profile{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:20px;
+border:5px solid white;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+margin-top:30px;
+}
+
+.card{
+background:rgba(255,255,255,.1);
+backdrop-filter:blur(10px);
+padding:20px;
+border-radius:20px;
+width:220px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.letter p{
+max-width:800px;
+line-height:2;
+font-size:20px;
+}
+
+.final{
+background:black;
+}
+
+.final h1{
+font-size:4rem;
+color:#ff6ea9;
+}
+
+.final h2{
+margin-top:20px;
+}
+
+
+
